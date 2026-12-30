@@ -1,0 +1,6 @@
+{
+  "appId": "com.angelstudio.messenger",
+  "appName": "AngelStudio",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
